@@ -1,0 +1,9 @@
+{
+  "description": "wordpress Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "oci://registry-1.docker.io/bitnamicharts/wordpress",
+    "versionLimit": 4
+  }
+}
